@@ -1,0 +1,41 @@
+  .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); 
+            gap: 20px;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            height: 200%;
+           
+        }
+        .tap{
+            background-color: #e6dcdc;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.7s;
+        }
+
+    #img{
+        width: 100px;
+        height: 100%;
+        border-radius: 8px;
+        margin-bottom: 15px;
+    }
+    button{
+    border: px solid #333;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    &:hover {
+        background-color: #ddd;
+    }
+    
+    }
+    .cart{
+        color: white;
+        justify-content: right;
+        align-items: right;
+        text-align: right;
+    }
